@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>character-counter</title>
+  </head>
+  <body
+    class="bg-bg-100 font-[sans-serif] flex items-center justify-center h-screen p-5"
+  >
+    <main
+      class="bg-bg-200 shadow-xl flex flex-col gap-5 p-8 rounded-[20px] border border-border-100 max-w-150 w-full"
+    >
+      <div class="">
+        <h1 class="text-text-100 font-bold text-[28px] mb-2">
+          Character Counter
+        </h1>
+        <span class="text-[14px] text-text-200">Type your message below</span>
+      </div>
+      <textarea
+      maxlength="280"
+        placeholder="Start typing..."
+        id="text_input"
+        class="bg-bg-300 w-full min-h-50 p-4 border-2 outline-none border-border-200 text-text-texterea text-[16px] transition-all duration-200 rounded-xl focus:border-2 focus:border-border-focus focus:bg-bg-focus placeholder:text-text-placeholder"
+      ></textarea>
+      <div class="text-right">
+        <span class="font-semibold text-text-300" id="conter">0 </span>
+        <span class="font-medium text-text-400">/ 280</span>
+      </div>
+      <div class="w-full h-1.5 rounded-[10px] overflow-hidden bg-bar-100">
+        <div id="bro_bro" class="h-1.5 rounded-[10px] overflow-hidden"></div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
